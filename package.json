@@ -29,14 +29,14 @@
     }
   },
   "devDependencies": {
-    "tree-sitter-cli": "^0.22.6",
+    "tree-sitter-cli": "^0.23.2",
     "prebuildify": "^6.0.0"
   },
   "scripts": {
-    "build_init": "tree-sitter generate && node-gyp configure && node-gyp build",
-    "build": "tree-sitter generate && node-gyp build",
+    "build_init": "tree-sitter generate --no-bindings && node-gyp configure && node-gyp build",
+    "build": "tree-sitter generate --no-bindings && node-gyp build",
     "test": "tree-sitter test",
-    "build-test": "tree-sitter generate && node-gyp build && tree-sitter test",
+    "build-test": "tree-sitter generate --no-bindings && node-gyp build && tree-sitter test",
     "install": "node-gyp-build",
     "prebuildify": "prebuildify --napi --strip"
   },

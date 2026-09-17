@@ -1,7 +1,7 @@
 ts := tree-sitter
 
 generate:
-	${ts} generate
+	${ts} generate --no-bindings
 
 test: generate
 	${ts} test
